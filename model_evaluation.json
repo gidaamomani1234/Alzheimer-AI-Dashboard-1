@@ -1,0 +1,14 @@
+{
+    "Model": "Logistic Regression",
+    "Training Samples": 198,
+    "Testing Samples": 55,
+    "Training Donors": 67,
+    "Testing Donors": 17,
+    "Cross Validation ROC-AUC": 1.0,
+    "Accuracy": 1.0,
+    "Balanced Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1 Score": 1.0,
+    "ROC-AUC": 1.0
+}
