@@ -7,8 +7,8 @@ import os
 # Project paths
 PROJECT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(PROJECT, "data")
-RESULTS = os.path.join(PROJECT, "results")
-FIGURES = os.path.join(PROJECT, "figures")
+RESULTS = PROJECT
+FIGURES = PROJECT
 
 # Page settings
 st.set_page_config(
